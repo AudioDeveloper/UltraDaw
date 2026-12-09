@@ -2,17 +2,19 @@ It's full featured DAW with classical multitrack + tracker + some live stuff.
 
 The official page is [ultradaw.com](https://ultradaw.com)
 
-Nightly build here
+Nightly builds available here 
+
 windows [ultradaw.com/software/udaw.zip](https://ultradaw.com/software/udaw.zip)
+
 linux [ultradaw.com/software/udaw.tar.gz](https://ultradaw.com/software/udaw.tar.gz)
 
 ![pic1](https://ultradaw.com/software/udaw_pics/2026-04-10_130056.png)
 
-Please be patient. This is a pre-release version. I would be very grateful if you could give me some feedback. Since this is a one-man project I don't have much time for testing. So I would be happy to receive any information about errors. Also, please write about what and how can be done better.
+I would be very grateful if you could give me some feedback. Since this is a one-man project I don't have much time for testing. So I would be happy to receive any information about errors. Also, please write about what and how can be done better.
 
-I'll be happy to get some donations from you via https://boosty.to/maksa_software/donate
+I'll be happy to get some donations from you via http://paypal.me/ultradaw
 
-Included fx/synth pack (october 2026) from the box
+Includes fx/synth pack (october 2026) from the box. Here they are :
 
 Filter (slope up to 384 dB) with LP/HP/BP/BR modes
 
@@ -58,7 +60,9 @@ Using computer keyboard as midi device (mapped to common modtracker keys)
 
 AB tracks state switch (mute/solo/monitoring/rec/volume/pan)
 
-Multipe master outs. Flexible config for cards with multiple outs
+Multiple master outs. Flexible config for cards with multiple outs
+
+No installers required. You can run it from a flash drive, and it will remember individual settings for each computer. 
 
 Universal finder. Find missed files, plugins, midi devices for migrated projects
 
@@ -74,7 +78,7 @@ VST2 with hi-speed bridge x86 plugins
 
 VST3, CLAP
 
-Plugins detailed info and manual set 32float / 64float processing
+Detailed information about plug-ins and fine-tuning (32/64-bit floating-point, CPU core load)
 
 Load plugins direct from filesystem (*.dll, *.vst3, *.clap files) or from UltraDAW database
 
@@ -118,7 +122,7 @@ Internal wave editor
 
 Destructive / non destructive editing
 
-Loop editor magifier
+Loop editor magnifier
 
 ## Modtracker
 
@@ -136,7 +140,7 @@ Helper to write mod commands
 
 ## Mixing
 
-Support ASIO / DirectSound (windows), ALSA / JACK (linux)
+Support ASIO / DirectSound / WASAPI (windows), ALSA / JACK (linux)
 
 Internal processing integer 16 bit, integer 32 bit, float 32 bit, float 64 bit. Choose what you prefer
 
@@ -146,7 +150,7 @@ Realtime approx mode – linear, cubic, sinc
 
 Manual sample-delay control of each track
 
-Multi core cpu support
+Multi-core cpu support
 
 ##  Latency
 
@@ -158,15 +162,13 @@ Detailed driver latency / buffers visualizer for fine tuning driver settings
 
 ##  Usability
 
-Single window interface. Straight and simple without overloaded whistles
+"Single-window" interface. However, you can detach the mixer/editor window if you wish. Straight and simple without overloaded whistles
 
 Keyboard driven window layout management
 
 Customizible color themes of every pixel on screen
 
 Total keyboard control (like old Amiga trackers)
-
-Detcahed mixer / edit if you prefer
 
 ##  Tech info
 
@@ -178,7 +180,7 @@ GPU for rendering UI. Use my own low-level Direct3D library in Windows version
 
 No used any third party libs in Windows version. Linux version is SDL3 powered
 
-ASIO, DirectSound, MIDI, VST, VST3, CLAP, X11, ALSA, JACK processing wrote by my self from scratch. Now i know almost all of this – looking for interesting job offers
+ASIO, DirectSound, WASAPI, MIDI, VST, VST3, CLAP, X11, ALSA, JACK processing wrote by my self from scratch. No any AI was used. Now i know almost all of this – looking for interesting job offers
 
 Maximum portable – just exe file a several of megs size and folder for settings
 
